@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Freeing "Our" Will</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="landing" id="landing">
+  <h1>Freeing "Our" Will</h1>
+  <p>The Human Paradox<br>In The Imagination Of Nature</p>
+  <button onclick="enter()">Enter</button>
+</div>
+
+<div class="viewer hidden" id="viewer">
+  <iframe 
+    src="pdfjs/web/viewer.html?file=../../pdf/Freeing-Our-Will.pdf#zoom=page-width"
+    frameborder="0">
+  </iframe>
+</div>
+
+<script>
+function enter() {
+  document.getElementById("landing").classList.add("hidden");
+  document.getElementById("viewer").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0e0e11;
+  color: #eaeaea;
+  font-family: Georgia, serif;
+}
+
+.landing {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.landing h1 {
+  font-weight: normal;
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.landing p {
+  opacity: 0.6;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+button {
+  background: transparent;
+  border: 1px solid #888;
+  color: #eaeaea;
+  padding: 10px 24px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #eaeaea;
+  color: #0e0e11;
+}
+
+.viewer {
+  width: 100%;
+  height: 100%;
+}
+
+.viewer iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.hidden {
+  display: none;
+}
